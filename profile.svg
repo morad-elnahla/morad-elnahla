@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Morad El-Nahla | AI Engineer</title>
+  <desc id="description">Bilingual search and AI agents. A hybrid search diagram shows two sets of ranked results merging into a single list.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".2">
+      <stop stop-color="#0C172B"/><stop offset="1" stop-color="#102B3A"/>
+    </linearGradient>
+    <linearGradient id="lines">
+      <stop stop-color="#9DB9FF"/><stop offset="1" stop-color="#55E3CC"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#A5D5DE" opacity=".22"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".35" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid"><rect x="450" width="550" height="190" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1000" height="190" rx="16" fill="url(#bg)"/>
+  <rect x="450" width="550" height="190" fill="url(#dots)" mask="url(#grid)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="44" y="92" fill="#F5FAFF" font-size="60" font-weight="700" letter-spacing="-2">Morad El-Nahla</text>
+    <text x="47" y="139" font-size="29" font-weight="500" fill="#65E7D2">AI Engineer</text>
+  </g>
+  <g stroke="url(#lines)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M592 50 C670 50 668 95 747 95 S827 55 871 55"/>
+    <path d="M592 140 C670 140 668 95 747 95 S827 135 871 135"/>
+    <path d="M747 95 H871" stroke="#65E7D2"/>
+  </g>
+  <g fill="#10243B" stroke="#95B2F7" stroke-width="2">
+    <rect x="551" y="28" width="52" height="44" rx="8"/>
+    <rect x="551" y="118" width="52" height="44" rx="8"/>
+  </g>
+  <g stroke="#B0C8FF" stroke-width="3" stroke-linecap="round">
+    <path d="M564 43 H590 M564 50 H581 M564 57 H586"/>
+    <path d="M565 141 v5 M573 135 v14 M581 131 v18 M589 139 v6"/>
+  </g>
+  <path d="m747 62 33 33-33 33-33-33Z" fill="#133847" stroke="#5FDCCB" stroke-width="2"/>
+  <g fill="#76F3DE"><circle cx="739" cy="95" r="3"/><circle cx="747" cy="87" r="3"/><circle cx="755" cy="95" r="3"/><circle cx="747" cy="103" r="3"/></g>
+  <g stroke="#5CE9D0" stroke-width="2" fill="#113544">
+    <rect x="870" y="42" width="82" height="26" rx="6"/>
+    <rect x="870" y="82" width="82" height="26" rx="6" opacity=".8"/>
+    <rect x="870" y="122" width="82" height="26" rx="6" opacity=".6"/>
+  </g>
+  <path d="M882 55 H938 M882 95 H924 M882 135 H907" stroke="#6DECD4" stroke-width="4" stroke-linecap="round"/>
+</svg>

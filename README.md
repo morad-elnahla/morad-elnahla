@@ -1,112 +1,35 @@
-<div align="center" width="50">
-<h1 align="center">🚀 Building AI Systems that Solve Real Problems</h1>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Data Scientist at work" width="40%"/><br>
-</div>
+<img src="profile.svg" width="100%" alt="Morad El-Nahla — AI Engineer">
 
-<h3 align="center">I'm Morad ElNahla 👋</h3>
-<h4 align="center">AI/ML Engineer | LLM & Agentic AI Applications</h4>
+I build **AI agents and retrieval systems for Arabic and English**. I’ve built a shopping assistant that understands Egyptian Arabic and a hospital simulator that shows how moving beds between departments affects wait times.
 
----
+**Open to AI engineering roles** · Egypt · [LinkedIn](https://www.linkedin.com/in/morad-elnahla/) · [Email](mailto:moradelnahla@gmail.com)
 
-### 👨‍💻 About Me
+## Selected projects
 
-🚀 AI/ML Engineer building **production-ready systems** (APIs, LLM tools, Agentic AI, ML pipelines).
-⚙️ Experienced in **FastAPI, Docker, Hugging Face deployment**, and end-to-end ML workflows.
-🧠 Worked across the full **LLM/Agentic AI stack** — PydanticAI, Groq, Gemini Embeddings, RAG, MongoDB Atlas.
-🩺 Also built deep learning systems for **medical image classification** (DenseNet169 on MURA X-Ray).
-📊 Focused on delivering **real-world impact**, not just notebooks.
-🎓 BSc Artificial Intelligence, Kafr El-Sheikh University (2026).
+| Project | Engineering highlights |
+| :--- | :--- |
+| **[TIX](https://github.com/morad-elnahla/TIX)** | An Egyptian Arabic shopping assistant keeps track of budgets and product choices. Query expansion raised Recall@5 from [97.1%](https://github.com/morad-elnahla/TIX/blob/main/eval/baseline_retrieval_round12_no_expansions.json) to [99.0%](https://github.com/morad-elnahla/TIX#testing) on 104 offline queries. |
+| **[Hospital Digital Twin](https://github.com/morad-elnahla/hospital-digital-twin)** | In a seven-agent simulation with synthetic data, moving three ER beds to a ward reduced its shortage from **9 beds to 6** but increased ER wait times. |
+| **[Cottonil BI](https://github.com/morad-elnahla/HVIA_Cottonil)** | Retail managers can compare sales and margins in Arabic across **1.14 million sales records**. [Python calculates the metrics](https://github.com/morad-elnahla/HVIA_Cottonil/blob/main/src/metrics.py) before the language model explains them. |
+| **[FinCon RAG](https://github.com/morad-elnahla/Echo_INC_Milestone_RAG)** | For financial policy questions, the [retrieval pipeline](https://github.com/morad-elnahla/Echo_INC_Milestone_RAG/blob/main/src/generation/chain.py) combines BM25 and vector search, reranks passages and cites the relevant sections. |
+| **[Kayfa Sales Agent](https://github.com/morad-elnahla/sales-agent)** | A bilingual course advisor helps learners compare [13 learning paths](https://github.com/morad-elnahla/sales-agent/blob/main/data/json/kayfa_roadmaps.json). Its [monitoring dashboard](https://github.com/morad-elnahla/sales-agent/blob/main/monitoring.py) tracks tool calls, latency and cost per reply. |
+| **[Abo Setta](https://github.com/morad-elnahla/HVIA-abosetta)** | An [independent audit](https://github.com/morad-elnahla/HVIA-abosetta/blob/main/audit/reference.py) matched **415 of 415** retail report totals to their source records across six reporting windows. |
 
-### 🔗 Contact Me
-<p align="center">
-<a href="https://linkedin.com/in/morad-elnahla" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:moradelnahla@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://wa.me/201024011971" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-</p>
+## How I evaluate bilingual search
 
----
+> متى يتم تصعيد تأخر خروج المرضى؟  
+> *When should a discharge delay be escalated?*
 
-### 🚀 Featured Projects
+The hospital simulator searches policies written in English. I added English search terms to Arabic questions while keeping citations tied to the original text. On a fixed test set, the expected policy appeared in the top three results for **10 of 10 Arabic questions**, up from 0 of 10. English stayed at 10 of 10.
 
-🩺 **Clinova AI – Multi-Specialty Medical Diagnosis Platform** *(Graduation Project, Team of 8)*
-Fine-tuned DenseNet169 on 36,808 MURA X-Ray images (14 classes) — Top-1 Accuracy 78.3%, Cohen's Kappa 0.764. Scored 95% (A+) on final defense.
-👉 [GitHub](https://github.com/morad-elnahla)
+[See the 20 test questions](https://github.com/morad-elnahla/hospital-digital-twin/blob/master/data/rag_eval_questions.json) · [Reproduce the evaluation](https://github.com/morad-elnahla/hospital-digital-twin/blob/master/docs/RAG_EVAL.md)
 
-🤖 **AI Sales Agent & Admin Dashboard** *(Kayfa Internship Capstone)*
-Full-stack Arabic RTL Agentic AI Sales Agent — PydanticAI, Groq (gpt-oss-120b), Gemini Embeddings, MongoDB Atlas — with an Admin Monitoring Dashboard for cost tracking, behavior trace replay, and hallucination detection.
-👉 [GitHub](https://github.com/morad-elnahla)
+## Engineering background
 
-💡 **CVscore – AI Resume Analyzer (LLM-based)**
-Analyzes resumes with AI scoring & structured feedback across relevance, keywords, and structure.
-👉 [Live Demo](https://huggingface.co/spaces/morad-elna7la/CVscore) | [GitHub](https://github.com/morad-elnahla/CVscore)
+**Tools** · Python, SQL, LangGraph, PydanticAI, FastAPI, PostgreSQL, Docker, GitHub Actions
 
-📉 **ChurnGuard – Customer Churn Prediction API**
-Predicts customer churn risk (ROC-AUC 83.6%) with a deployed ML model and live interface.
-👉 [Live Demo](https://huggingface.co/spaces/morad-elna7la/churn-prediction) | [GitHub](https://github.com/morad-elnahla/churn-prediction)
+**Internships** · ZAWolf (hospital simulation), HVIA (retail analytics), Kayfa (AI sales assistant)
 
-💰 **SmartPrice Engine – Dynamic Pricing API**
-Real-time ML pricing using XGBoost (R²=0.83) with a REST API.
-👉 [Live Demo](https://huggingface.co/spaces/morad-elna7la/smartprice-engine) | [GitHub](https://github.com/morad-elnahla/smartprice-engine)
+**BSc in Artificial Intelligence** · Kafr El-Sheikh University, 2026
 
----
-
-### 🛠️ Tech Stack
-
-**LLMs, NLP & Agentic AI:**
-`PydanticAI` | `Groq API (LLaMA 3.3 70B)` | `Gemini Embeddings` | `RAG` | `Prompt Engineering`
-
-**ML / DL:**
-`Scikit-learn` | `XGBoost` | `TensorFlow` | `Keras` | `CNN`
-
-**Backend & Deployment:**
-`FastAPI` | `Docker` | `Hugging Face Spaces` | `Streamlit`
-
-**Data & Databases:**
-`Pandas` | `NumPy` | `Matplotlib` | `Seaborn` | `MongoDB Atlas`
-
-**Tools:**
-`Git` | `GitHub` | `Jupyter`
-
-### 🚀 GitHub Stats
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=morad-elnahla&theme=tokyonight"
-  />
-</p>
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=morad-elnahla&theme=tokyonight"
-    height="165"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=morad-elnahla&theme=tokyonight"
-    height="165"
-  />
-</p>
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=morad-elnahla&theme=tokyonight"
-    height="165"
-  />
-</p>
-
-<br><br><br>
-
----
-
-### 🧠 Current Focus
-
-- Actively seeking **Junior AI/ML Engineer** roles
-- Building and shipping **Agentic AI applications** (PydanticAI, RAG, Groq)
-- Designing **production ML APIs**
-- Improving **model performance & deployment pipelines (MLOps)**
-
----
-
-### 📈 Fun Fact
-
-> "Data is the new oil — but only if you know how to refine it."
-
----
-
-<p align="center">⭐ From <a href="https://github.com/morad-elnahla">Morad ElNahla</a></p>
+For my [team graduation project](https://github.com/morad-elnahla/MURA-multiclass-xray-classifier), I fine-tuned DenseNet169 to classify X-rays across 14 MURA classes. The model achieved **78.3% top-1 accuracy** and **0.774 macro F1** on 3,197 test images.
