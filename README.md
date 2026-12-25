@@ -1,4 +1,4 @@
-<img src="profile.svg" width="100%" alt="Morad El-Nahla · AI Engineer building AI agents and search systems for Arabic and English">
+<img src="profile.svg?v=2" width="100%" alt="Morad El-Nahla · AI Engineer building AI agents and search systems for Arabic and English">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/morad-elnahla/"><img src="assets/linkedin.svg" width="118" alt="LinkedIn"></a>
