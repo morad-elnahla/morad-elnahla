@@ -1,7 +1,9 @@
+<p align="center">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/nile-small.svg">
   <img src="assets/nile.svg" width="100%" alt="Morad El-Nahla · AI Engineer · I build search systems and AI agents for Arabic and English speakers.">
 </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/morad-elnahla/morad-elnahla/blob/main/PROJECTS.md"><img src="assets/index.svg" width="124" alt="All projects"></a>
@@ -10,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/morad-elnahla/morad-elnahla/blob/main/PROJECTS.md#tix"><img src="assets/store.svg" width="410" alt="TIX · Egyptian Arabic product search. A top-five match on 103 of 104 offline queries. Read the case study."></a>
-  <a href="https://github.com/morad-elnahla/morad-elnahla/blob/main/PROJECTS.md#hospital-digital-twin"><img src="assets/ward.svg" width="410" alt="Hospital Digital Twin · Moving three beds reduced the simulated ward shortage from 9 beds to 6 and increased ER waits. Read the case study."></a>
+  <a href="https://github.com/morad-elnahla/morad-elnahla/blob/main/PROJECTS.md#tix"><img src="assets/store.svg" width="416" alt="TIX · Egyptian Arabic product search. A top-five match on 103 of 104 offline queries. Read the case study."></a>&ensp;
+  <a href="https://github.com/morad-elnahla/morad-elnahla/blob/main/PROJECTS.md#hospital-digital-twin"><img src="assets/ward.svg" width="416" alt="Hospital Digital Twin · Moving three beds reduced the simulated ward shortage from 9 beds to 6 and increased ER waits. Read the case study."></a>
 </p>
 
 ### About me
