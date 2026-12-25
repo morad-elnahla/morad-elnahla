@@ -1,6 +1,16 @@
 # Morad El-Nahla · Selected work
 
-[Profile](https://github.com/morad-elnahla) &nbsp; / &nbsp; [TIX](#tix) &nbsp; / &nbsp; [Hospital Digital Twin](#hospital-digital-twin) &nbsp; / &nbsp; [More projects](#more-projects)
+[GitHub profile](https://github.com/morad-elnahla) &nbsp; · &nbsp; [TIX case study](#tix) &nbsp; · &nbsp; [Hospital Digital Twin case study](#hospital-digital-twin)
+
+| Project | What I built | Inspect on GitHub |
+| --- | --- | --- |
+| [TIX](https://github.com/morad-elnahla/TIX) | Egyptian Arabic product search with follow-up questions | [Conversation tests](https://github.com/morad-elnahla/TIX/blob/main/tests/test_customer_followups.py#L54-L68) |
+| [Hospital Digital Twin](https://github.com/morad-elnahla/hospital-digital-twin) | A seven-agent simulator and bilingual policy search | [20 test results](https://github.com/morad-elnahla/hospital-digital-twin/blob/master/docs/rag_eval_results.json) |
+| [Cottonil BI](https://github.com/morad-elnahla/HVIA_Cottonil) | Arabic retail analytics across 1.14 million records | [Dashboard](https://github.com/morad-elnahla/HVIA_Cottonil/blob/main/photo/1.png) · [Follow-up test](https://github.com/morad-elnahla/HVIA_Cottonil/blob/main/tests/test_assistant_regression.py#L106-L114) |
+| [FinCon RAG](https://github.com/morad-elnahla/Echo_INC_Milestone_RAG) | Hybrid policy search with section citations | [Search code](https://github.com/morad-elnahla/Echo_INC_Milestone_RAG/blob/main/src/retrieval/hybrid_search.py) · [Benchmark](https://github.com/morad-elnahla/Echo_INC_Milestone_RAG/blob/main/data/golden_eval_set.json) |
+| [Kayfa](https://github.com/morad-elnahla/sales-agent) | A bilingual course advisor with CRM handoff | [Conversation](https://github.com/morad-elnahla/sales-agent/blob/main/images/2.png) · [Monitoring](https://github.com/morad-elnahla/sales-agent/blob/main/monitoring.py) |
+| [Abo Setta](https://github.com/morad-elnahla/HVIA-abosetta) | Financial reporting with 415 reconciliation checks | [Dashboard](https://github.com/morad-elnahla/HVIA-abosetta/blob/main/docs/images/showcase-dashboard.png) · [Audit](https://github.com/morad-elnahla/HVIA-abosetta/blob/main/audit/reference.py) |
+| [Clinova AI](https://github.com/morad-elnahla/MURA-multiclass-xray-classifier) | X-ray classification across 14 classes, built with a team of eight | [Model evaluation](https://github.com/morad-elnahla/MURA-multiclass-xray-classifier#readme) |
 
 ## TIX
 
@@ -11,7 +21,7 @@
 > هات تفاصيل المنتج التاني  
 > *Show me the second product.*
 
-Running a fresh search could change the order of the results. I kept the catalog IDs in display order so the assistant could look up the item the shopper meant. A request like “show me the women's options on the same budget” also carries the price filter into the next search.
+In the [regression test](https://github.com/morad-elnahla/TIX/blob/main/tests/test_customer_followups.py#L54-L68), the shopper sees a dress followed by a blue shirt. Asking about the second product should return the shirt. Running a fresh search could change the order of the results. I kept the catalog IDs in display order so the assistant could look up the item the shopper meant. A request like “show me the women's options on the same budget” also carries the price filter into the next search.
 
 ### How much did query expansion help?
 
@@ -72,7 +82,7 @@ python db/evaluate_rag.py --k 3
 
 ### [Cottonil BI](https://github.com/morad-elnahla/HVIA_Cottonil) · Retail analytics
 
-At HVIA, I built an Arabic assistant for comparing sales, margins and inventory across **1.14 million sales records**. [Python calculates the metrics](https://github.com/morad-elnahla/HVIA_Cottonil/blob/main/src/metrics.py) before the model explains them. A manager can switch from sales to margins while keeping the same branches and dates.
+At HVIA, I built an Arabic assistant for comparing sales, margins and inventory across **1.14 million sales records**. [Python calculates the metrics](https://github.com/morad-elnahla/HVIA_Cottonil/blob/main/src/metrics.py) before the model explains them. In the [conversation test](https://github.com/morad-elnahla/HVIA_Cottonil/blob/main/tests/test_assistant_regression.py#L106-L114), a manager asks for Cairo sales in September, then “والربح؟” (*And profit?*). The assistant keeps both Cairo and September until the manager switches to Alexandria.
 
 ### [FinCon RAG](https://github.com/morad-elnahla/Echo_INC_Milestone_RAG) · Financial policy search
 
@@ -92,4 +102,4 @@ For our eight-person graduation project, I fine-tuned DenseNet169 on 14 MURA cla
 
 ---
 
-[Back to profile](https://github.com/morad-elnahla) &nbsp; · &nbsp; [All repositories](https://github.com/morad-elnahla?tab=repositories) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/morad-elnahla/)
+[Back to profile](https://github.com/morad-elnahla) &nbsp; · &nbsp; [All repositories](https://github.com/morad-elnahla?tab=repositories)
